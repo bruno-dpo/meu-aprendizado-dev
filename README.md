@@ -19,6 +19,7 @@ Uso de tecnologias digitais para o bem-estar de animais domésticos em situaçõ
 
 | Documento | Descrição |
 |-----------|-----------|
+| [Como publicar no GitHub](docs/00-como-publicar-no-github.md) | Instruções para criar o repositório e fazer push |
 | [Contextualização](docs/01-contextualizacao.md) | Cenário das enchentes no RS e impactos nos animais |
 | [Problema de pesquisa](docs/02-problema.md) | Desafios identificados e lacunas |
 | [Escopo](docs/03-escopo.md) | Delimitação do projeto |
